@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Packages — Orbitra</title>
+<meta name="description" content="Full detail on all eight Orbitra launch packages, ecommerce add-ons, upgrade paths, Care Plan tiers, ongoing services, and upsell packages.">
+<link rel="stylesheet" href="/styles.css">
+<style>
+.page-hero{padding:clamp(3rem,6vw,5rem) 0 clamp(2rem,4vw,3rem)}
+.page-hero h1{margin-bottom:1.25rem;max-width:760px}
+.page-hero .lede{color:var(--color-muted);max-width:640px;margin-bottom:1.5rem}
+.toc{display:flex;flex-wrap:wrap;gap:0 1.25rem;align-items:center;border-top:1px solid var(--color-border);border-bottom:1px solid var(--color-border);padding:0.875rem 0;margin-top:1.5rem}
+.toc a{font-family:var(--font-sans);font-size:14px;color:var(--color-primary);line-height:2}
+.toc .sep{color:var(--color-muted);font-family:var(--font-sans);font-size:14px}
+.tier-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:0.25rem}
+.deposit-line{font-family:var(--font-sans);font-size:13px;color:var(--color-muted);margin-bottom:0.75rem}
+.suited{font-family:var(--font-serif);font-style:italic;color:var(--color-muted);font-size:0.95rem;margin-top:0.75rem;line-height:1.55}
+.upgrade-list{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--color-border);border-radius:var(--radius-card);overflow:hidden}
+@media(max-width:640px){.upgrade-list{grid-template-columns:1fr}}
+.upgrade-list li{padding:1.125rem 1.25rem;border-bottom:1px solid var(--color-border);font-size:0.95rem;display:flex;justify-content:space-between;gap:1rem;align-items:baseline}
+.upgrade-list li:nth-child(odd){border-right:1px solid var(--color-border)}
+@media(max-width:640px){.upgrade-list li:nth-child(odd){border-right:0}}
+.upgrade-list li .label{color:var(--color-text);flex:1}
+.upgrade-list li .val{font-family:var(--font-serif);color:var(--color-ink);white-space:nowrap}
+.bundle-box{background:var(--color-primary-soft);border:1px solid var(--color-primary);border-radius:var(--radius-card);padding:1.25rem 1.5rem;margin:1.5rem 0}
+.bundle-box .bundle-label{font-family:var(--font-sans);font-size:12px;color:var(--color-primary);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:0.375rem;font-weight:600}
+.bundle-box p{font-size:0.95rem;color:var(--color-text)}
+.bundle-box strong{color:var(--color-ink);font-weight:500}
+.care-footer{font-family:var(--font-serif);color:var(--color-muted);font-size:0.95rem;margin-top:1.5rem;max-width:680px;line-height:1.65}
+.ongoing-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,2vw,1.5rem)}
+@media(max-width:768px){.ongoing-grid{grid-template-columns:1fr}}
+.tier-row{display:flex;justify-content:space-between;align-items:baseline;padding:0.625rem 0;border-bottom:1px solid var(--color-border);font-size:0.95rem}
+.tier-row:last-child{border-bottom:0}
+.tier-row .name{font-family:var(--font-sans);font-size:13px;color:var(--color-ink);letter-spacing:0.04em;font-weight:500}
+.tier-row .val{font-family:var(--font-serif);color:var(--color-ink)}
+.note-line{font-family:var(--font-sans);font-size:13px;color:var(--color-muted);margin-top:0.875rem}
+.upsell-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2vw,1.5rem)}
+@media(max-width:640px){.upsell-grid{grid-template-columns:1fr}}
+.upsell-card{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;padding:1.25rem 1.5rem;background:var(--color-bg);border:1px solid var(--color-border);border-radius:var(--radius-card)}
+.upsell-card h4{font-size:1.1rem;margin-bottom:0.25rem}
+.upsell-card p{font-size:0.9rem;color:var(--color-muted)}
+.upsell-card .val{font-family:var(--font-serif);font-size:1.25rem;color:var(--color-ink);white-space:nowrap}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="/" class="brand-mark site-logo">
+      <img src="https://orbitravtwo.vercel.app/logo_test.svg" alt="Orbitra logo" class="site-logo-img">
+      <span class="wordmark site-logo-text">Orbitra</span>
+    </a>
+    <nav class="nav-links nav-menu" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/packages">Packages</a>
+      <a href="/about">About</a>
+      <a href="/faq">FAQ</a>
+      <a href="https://tally.so/r/gDJ7Zl" class="btn-primary" target="_self">Start your launch audit</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero section-tint-a">
+    <div class="container reveal">
+      <span class="eyebrow">Packages</span>
+      <h1>Every package, in full detail.</h1>
+      <p class="lede">Eight launch packages, ecommerce add-ons and upgrade paths, the Care Plan with all four commitment tiers, ongoing services for after launch, and upsells for existing clients. Pricing is fixed and published — no quotes, no negotiation.</p>
+      <div class="btn-row">
+        <a href="https://tally.so/r/gDJ7Zl" class="btn-primary" target="_self">Start your launch audit</a>
+        <a href="#service-packages" class="btn-secondary">See packages</a>
+      </div>
+      <nav class="toc" aria-label="On this page">
+        <a href="#service-packages">Service packages</a><span class="sep">·</span>
+        <a href="#ecommerce-packages">Ecommerce packages</a><span class="sep">·</span>
+        <a href="#ecommerce-addons">Add-ons</a><span class="sep">·</span>
+        <a href="#upgrade-paths">Upgrade paths</a><span class="sep">·</span>
+        <a href="#care-plan">Care Plan</a><span class="sep">·</span>
+        <a href="#ongoing">Ongoing services</a><span class="sep">·</span>
+        <a href="#upsells">Upsells</a>
+      </nav>
+    </div>
+  </section>
+
+  <section id="service-packages" class="section-tint-b">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Service business packages</span>
+        <h2>Four ways to launch.</h2>
+        <p class="lede">Pick the package that fits where your business is now. Each one includes website, branding, social setup, education, and support — at a fixed price with installments.</p>
+        <hr class="rule">
+      </div>
+      <div class="grid grid-2 reveal-stagger">
+
+        <article class="card">
+          <div class="tier-head">
+            <div>
+              <div class="tier-name">Starter Launch</div>
+              <div class="price">Rs 25,000</div>
+            </div>
+          </div>
+          <p class="deposit-line">Rs 10,000 deposit + Rs 15,000 at handover</p>
+          <ul class="deliverables">
+            <li>Single-page website (landing page format)</li>
+            <li>Basic branding — logo, 3-colour palette, typography</li>
+            <li>Social starter kit — FB + IG setup, 5 post templates, 1-page guide</li>
+            <li>2 calls (onboarding + handover), 1-page manual</li>
+            <li>30-day WhatsApp support</li>
+          </ul>
+          <p class="platform-meta">Timeline: 30 days · Platform: Vercel (static)</p>
+          <p class="care-line">Care Plan available from Rs 2,667/month — optional, recommended.</p>
+          <p class="suited">Suited to entrepreneurs launching their first digital presence with a single focused offer or message.</p>
+          <div class="btn-row" style="margin-top:1.5rem"><a href="https://tally.so/r/gDJ7Zl" class="btn-secondary" target="_self">Start your launch audit</a></div>
+        </article>
+
+        <article class="card">
+          <div class="tier-head">
+            <div>
+              <div class="tier-name">Essential Launch</div>
+              <div class="price">Rs 40,000</div>
+            </div>
+          </div>
+          <p class="deposit-line">Rs 16,000 deposit + Rs 24,000 at handover</p>
+          <ul class="deliverables">
+            <li>3-page WordPress site (Home, Services, Contact)</li>
+            <li>Basic branding — logo with 1 variant, 4-colour palette, 1-page brand guide</li>
+            <li>Social profile setup with branded assets (no managed posting)</li>
+            <li>1 training call + 1-page custom usage guide</li>
+            <li>30-day WhatsApp support</li>
+          </ul>
+          <p class="platform-meta">Timeline: 45 days · Platform: WordPress on Teal Host</p>
+          <p class="care-line">Care Plan available from Rs 2,667/month — optional, recommended.</p>
+          <p class="suited">Suited to businesses with 2–4 services who need a real multi-page site but not yet a full branding system or managed social.</p>
+          <div class="btn-row" style="margin-top:1.5rem"><a href="https://tally.so/r/gDJ7Zl" class="btn-secondary" target="_self">Start your launch audit</a></div>
+        </article>
+
+        <article class="card card-featured">
+          <span class="most-popular">Most popular</span>
+          <div class="tier-head">
+            <div>
+              <div class="tier-name">Full Launch</div>
+              <div class="price">Rs 65,000</div>
+            </div>
+          </div>
+          <p class="deposit-line">Rs 26,000 deposit + 2 installments of Rs 19,500</p>
+          <ul class="deliverables">
+            <li>4–6 page WordPress website</li>
+            <li>Full branding — logo system, 5-colour palette, type system, brand PDF, business card, social assets</li>
+            <li>1-month social setup — 2 platforms, 3 pillars, 10 templates, calendar, first 12 posts, handover doc</li>
+            <li>4 calls (discovery, brand review, website handover, social handover) + custom business manual</li>
+            <li>60-day WhatsApp support</li>
+          </ul>
+          <p class="platform-meta">Timeline: 60 days · Platform: WordPress on Teal Host</p>
+          <p class="care-line">Care Plan available from Rs 2,667/month — optional, recommended.</p>
+          <p class="suited">Suited to businesses with multiple services, active client acquisition needs, and readiness for a complete brand + digital launch.</p>
+          <div class="btn-row" style="margin-top:1.5rem"><a href="https://tally.so/r/gDJ7Zl" class="btn-primary" target="_self">Start your launch audit</a></div>
+        </article>
+
+        <article class="card">
+          <div class="tier-head">
+            <div>
+              <div class="tier-name">Premium Launch</div>
+              <div class="price">Rs 95,000</div>
+            </div>
+          </div>
+          <p class="deposit-line">Rs 38,000 deposit + 2 installments of Rs 28,500</p>
+          <ul class="deliverables">
+            <li>7–10 page WordPress site with optional booking, service pages, analytics, business email</li>
+            <li>Expanded branding — logo system with variants and favicon, extended palette with accessibility rules, 6–8 page brand PDF, card + letterhead + email signature, full social template library</li>
+            <li>Social setup month + 30-day post-launch check-in + optional 3rd platform + 1 short-form video template</li>
+            <li>5 calls (Full Launch calls + 30-day review) + custom video walkthrough</li>
+            <li>90-day WhatsApp support</li>
+          </ul>
+          <p class="platform-meta">Timeline: 75 days · Platform: WordPress on Teal Host</p>
+          <p class="care-line">Care Plan available from Rs 2,667/month — optional, recommended.</p>
+          <p class="suited">Suited to established businesses professionalising operations, scaling reach, or needing more polish and post-launch support.</p>
+          <div class="btn-row" style="margin-top:1.5rem"><a href="https://tally.so/r/gDJ7Zl" class="btn-secondary" target="_self">Start your launch audit</a></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="ecommerce-packages" class="section-tint-a">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Ecommerce packages</span>
+        <h2>Selling products online? Here's how we set you up on Shopify.</h2>
+        <p class="lede">All ecommerce packages run on Shopify, hosted by Orbitra's Shopify Partner account. 40% deposit + balance over 2 installments matched to delivery milestones.</p>
+        <hr class="rule">
+      </div>
+      <div class="grid grid-2 reveal-stagger">
+
+        <article class="card">
+          <div class="tier-head">
+            <div>
+              <div class="tier-name">Ecommerce Lite</div>
+              <div class="price">Rs 45,000</div>
+            </div>
+          </div>
+          <p class="deposit-line">Rs 18,000 deposit + Rs 27,000 at handover</p>
+          <ul class="deliverables">
+            <li>1–10 products configured</li>
+            <li>Shopify free theme with brand colours and typography applied</li>
+            <li>Single delivery zone (Mauritius)</li>
+            <li>Standard email notification templates</li>
+            <li>1 training call + handover document, 30-day launch support</li>
+          </ul>
+          <p class="platform-meta">Timeline: 35 days · Payment options configured at checkout: Stripe, MIPS, MCB Juice send-to-mobile</p>
+          <div class="shopify-disclosure">
+            <div class="disclosure-head">Ongoing monthly costs (separate from package price)</div>
+            <p>Shopify subscription: <strong>Rs 1,600/month</strong>, paid directly to Shopify.<br>Orbitra Care Plan (optional, recommended): from <strong>Rs 2,667/month</strong>.<br>With Care Plan, total ongoing is approximately Rs 4,267 to Rs 5,100/month depending on commitment tier.</p>
+          </div>
+          <p class="suited">Suited to entrepreneurs launching with a small, focused starter catalogue. Client provides finished assets.</p>
+          <div class="btn-row" style="margin-top:1.5rem"><a href="https://tally.so/r/gDJ7Zl" class="btn-secondary" target="_self">Start your launch audit</a></div>
+        </article>
+
+        <article class="card">
+          <div class="tier-head">
+            <div>
+              <div class="tier-name">Ecommerce Starter</div>
+              <div class="price">Rs 75,000</div>
+            </div>
+          </div>
+          <p class="deposit-line">Rs 30,000 deposit + balance over 2 installments</p>
+          <ul class="deliverables">
+            <li>11–30 products configured</li>
+            <li>Shopify theme customisation in brand language</li>
+            <li>Multiple collections supported</li>
+            <li>Single delivery zone with click-and-collect option</li>
+            <li>Email templates customised to brand, 1-month launch support</li>
+          </ul>
+          <p class="platform-meta">Timeline: 45 days · Payment options configured at checkout: Stripe, MIPS, MCB Juice send-to-mobile</p>
+          <div class="shopify-disclosure">
+            <div class="disclosure-head">Ongoing monthly costs (separate from package price)</div>
+            <p>Shopify subscription: <strong>Rs 1,600/month</strong>, paid directly to Shopify.<br>Orbitra Care Plan (optional, recommended): from <strong>Rs 2,667/month</strong>.<br>With Care Plan, total ongoing is approximately Rs 4,267 to Rs 5,100/month depending on commitment tier.</p>
+          </div>
+          <div class="btn-row" style="margin-top:1.5rem"><a href="https://tally.so/r/gDJ7Zl" class="btn-secondary" target="_self">Start your launch audit</a></div>
+        </article>
+
+        <article class="card card-featured">
+          <span class="most-popular">Most popular</span>
+          <div class="tier-head">
+            <div>
+              <div class="tier-name">Ecommerce Full</div>
+              <div class="price">Rs 110,000</div>
+            </div>
+          </div>
+          <p class="deposit-line">Rs 44,000 deposit + balance over 2 installments</p>
+          <ul class="deliverables">
+            <li>31–100 products configured</li>
+            <li>Multiple delivery zones (Mauritius + click-and-collect)</li>
+            <li>Enhanced theme customisation</li>
+            <li>Content support — Orbitra writes descriptions or optimises photos (client choice)</li>
+          </ul>
+          <p class="platform-meta">Timeline: 60 days · Payment options configured at checkout: Stripe, MIPS, MCB Juice send-to-mobile</p>
+          <div class="shopify-disclosure">
+            <div class="disclosure-head">Ongoing monthly costs (separate from package price)</div>
+            <p>Shopify subscription: <strong>Rs 1,600/month</strong>, paid directly to Shopify.<br>Orbitra Care Plan (optional, recommended): from <strong>Rs 2,667/month</strong>.<br>With Care Plan, total ongoing is approximately Rs 4,267 to Rs 5,100/month depending on commitment tier.</p>
+          </div>
+          <div class="btn-row" style="margin-top:1.5rem"><a href="https://tally.so/r/gDJ7Zl" class="btn-primary" target="_self">Start your launch audit</a></div>
+        </article>
+
+        <article class="card">
+          <div class="tier-head">
+            <div>
+              <div class="tier-name">Ecommerce Premium</div>
+              <div class="price">Rs 165,000</div>
+            </div>
+          </div>
+          <p class="deposit-line">Rs 66,000 deposit + balance over 2 installments</p>
+          <ul class="deliverables">
+            <li>100+ products or complex variants</li>
+            <li>Full content support — descriptions and photo optimisation workflow</li>
+            <li>One advanced feature included — subscriptions, configurator, or B2B pricing</li>
+          </ul>
+          <p class="platform-meta">Timeline: 90 days · Payment options configured at checkout: Stripe, MIPS, MCB Juice send-to-mobile</p>
+          <div class="shopify-disclosure">
+            <div class="disclosure-head">Ongoing monthly costs (separate from package price)</div>
+            <p>Shopify subscription: <strong>Rs 1,600/month</strong>, paid directly to Shopify.<br>Orbitra Care Plan (optional, recommended): from <strong>Rs 2,667/month</strong>.<br>With Care Plan, total ongoing is approximately Rs 4,267 to Rs 5,100/month depending on commitment tier.</p>
+          </div>
+          <div class="btn-row" style="margin-top:1.5rem"><a href="https://tally.so/r/gDJ7Zl" class="btn-secondary" target="_self">Start your launch audit</a></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="ecommerce-addons" class="section-tint-b">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Ecommerce add-ons</span>
+        <h2>Stack on what you need.</h2>
+        <p class="lede">One-off additions to any ecommerce package. Priced fixed, added to scope at signing.</p>
+        <hr class="rule">
+      </div>
+      <div class="reveal">
+        <ul class="upgrade-list">
+          <li><span class="label">Product photography session (external photographer partner)</span><span class="val">Rs 8,000</span></li>
+          <li><span class="label">Product description writing (per 25 products)</span><span class="val">Rs 5,000</span></li>
+          <li><span class="label">Additional 25 products beyond tier limit</span><span class="val">Rs 4,000</span></li>
+          <li><span class="label">Additional delivery zone setup</span><span class="val">Rs 2,500</span></li>
+          <li><span class="label">Advanced feature (subscriptions, configurator, B2B)</span><span class="val">Rs 15,000</span></li>
+          <li><span class="label">Shopify app integration (beyond defaults)</span><span class="val">Rs 3,500</span></li>
+        </ul>
+      </div>
+
+      <div id="upgrade-paths" class="section-head reveal" style="margin-top:clamp(3rem,5vw,4rem)">
+        <span class="eyebrow">Upgrade paths</span>
+        <h2>Move up when your catalogue grows.</h2>
+        <p class="lede">If your store outgrows its tier, migrate without rebuilding from scratch.</p>
+        <hr class="rule">
+      </div>
+      <div class="reveal">
+        <ul class="upgrade-list">
+          <li><span class="label">Lite to Starter migration (past 10 products)</span><span class="val">Rs 35,000</span></li>
+          <li><span class="label">Add 5 products to Lite (without migrating)</span><span class="val">Rs 8,000</span></li>
+          <li><span class="label">Starter to Full migration (past 30 products)</span><span class="val">Rs 40,000</span></li>
+          <li><span class="label">Full to Premium migration (past 100 products)</span><span class="val">Rs 60,000</span></li>
+          <li><span class="label">Bulk product import (50+ products at once)</span><span class="val">Rs 15,000</span></li>
+          <li><span class="label">Annual catalogue refresh (photos / descriptions)</span><span class="val">Rs 12,000</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="care-plan" class="section-tint-a">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Care Plan</span>
+        <h2>Keep your site running, on your terms.</h2>
+        <p class="lede">The Care Plan keeps hosting active, backups current, your domain secure, and minor updates handled — so you can focus on running your business, not maintaining your website. Optional, strongly recommended.</p>
+        <hr class="rule">
+      </div>
+
+      <div class="reveal">
+        <table class="care-table">
+          <thead>
+            <tr><th>Tier</th><th>Price</th><th>Effective monthly</th><th>Notes</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="tier">Monthly</td><td class="amount">Rs 3,500 / month</td><td class="amount">Rs 3,500</td><td class="note">No commitment, cancel any time with 30 days notice</td></tr>
+            <tr><td class="tier">Quarterly</td><td class="amount">Rs 9,500 / quarter</td><td class="amount">≈ Rs 3,167</td><td class="note">≈ 10% savings, cancel at end of quarter with 14 days notice</td></tr>
+            <tr><td class="tier">Semi-annual</td><td class="amount">Rs 17,500 / six months</td><td class="amount">≈ Rs 2,917</td><td class="note">≈ 17% savings, cancel at end of term with 14 days notice</td></tr>
+            <tr><td class="tier">Annual</td><td class="amount">Rs 32,000 / year</td><td class="amount">≈ Rs 2,667</td><td class="note">≈ 24% savings, cancel at end of term with 30 days notice</td></tr>
+          </tbody>
+        </table>
+
+        <div class="bundle-box">
+          <div class="bundle-label">First-year bundle</div>
+          <p>Bundle the first year with any launch package at signing for <strong>Rs 28,000</strong> — a one-time saving of Rs 4,000 off the annual tier. After year one, the Care Plan renews at standard tier pricing.</p>
+        </div>
+
+        <div class="grid grid-2" style="margin-top:2rem">
+          <div>
+            <h3 style="margin-bottom:0.75rem">What's included (all tiers)</h3>
+            <ul class="deliverables">
+              <li>Hosting, domain, and business email kept active</li>
+              <li>Daily backups and security monitoring</li>
+              <li>Up to 2 minor content updates per month</li>
+              <li>Additional updates at Rs 1,500 each, billed transparently</li>
+              <li>Monthly performance snapshot</li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="margin-bottom:0.75rem">If you'd rather self-manage</h3>
+            <ul class="deliverables">
+              <li>Full admin access to your WordPress or Shopify dashboard</li>
+              <li>Hosting and domain credentials transferred to your name</li>
+              <li>Step-by-step manual for common updates</li>
+              <li>Recordings of training calls</li>
+              <li>One-off support available at Rs 1,500/hour (30-minute minimum)</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="care-footer">You can subscribe to the Care Plan at any time, from any tier — no penalty for previously declining. You can also upgrade to a longer commitment whenever you like, with the price difference prorated.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="ongoing" class="section-tint-b">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Ongoing services</span>
+        <h2>What comes next, when you're ready.</h2>
+        <p class="lede">Available to clients who've completed a launch package. Designed to extend reach and keep momentum after the site is live.</p>
+        <hr class="rule">
+      </div>
+
+      <div class="ongoing-grid reveal-stagger">
+
+        <article class="card">
+          <div class="card-eyebrow">Ads management</div>
+          <h3 style="margin-bottom:0.5rem">Run paid campaigns, properly.</h3>
+          <p style="color:var(--color-muted);margin-bottom:1rem">3-month minimum, then monthly. Ad spend is always separate from the management fee — you fund your ad account directly.</p>
+          <div>
+            <div class="tier-row"><span class="name">Light</span><span class="val">Rs 10,000 / mo + min Rs 5,000 ad spend</span></div>
+            <div class="tier-row"><span class="name">Standard</span><span class="val">Rs 15,000 / mo + min Rs 10,000 ad spend</span></div>
+            <div class="tier-row"><span class="name">Active</span><span class="val">Rs 20,000 / mo + min Rs 15,000 ad spend</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-eyebrow">Social continuation</div>
+          <h3 style="margin-bottom:0.5rem">Extend the launch month.</h3>
+          <p style="color:var(--color-muted);margin-bottom:1rem">Continues the social setup from Full and Premium Launch packages — content production, scheduling, and management.</p>
+          <div>
+            <div class="tier-row"><span class="name">Light</span><span class="val">Rs 12,000 / month</span></div>
+            <div class="tier-row"><span class="name">Standard</span><span class="val">Rs 18,000 / month</span></div>
+            <div class="tier-row"><span class="name">Active</span><span class="val">Rs 25,000 / month</span></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="upsells" class="section-tint-a">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Upsell packages</span>
+        <h2>One-off add-ons for existing clients.</h2>
+        <p class="lede">Already launched with Orbitra? These are the most common things clients ask for once their site has been live for a while.</p>
+        <hr class="rule">
+      </div>
+
+      <div class="upsell-grid reveal-stagger">
+        <article class="upsell-card">
+          <div><h4>Add 3 pages to your site</h4><p>New service pages, landing pages, or content sections.</p></div>
+          <div class="val">Rs 8,000</div>
+        </article>
+        <article class="upsell-card">
+          <div><h4>Add a booking system</h4><p>Appointment or booking module integrated into your existing site.</p></div>
+          <div class="val">Rs 10,000</div>
+        </article>
+        <article class="upsell-card">
+          <div><h4>Add ecommerce (up to 10 products)</h4><p>Add a simple shop module to your existing site.</p></div>
+          <div class="val">Rs 25,000</div>
+        </article>
+        <article class="upsell-card">
+          <div><h4>Site refresh (12-month+ clients)</h4><p>Visual refresh, copy review, and structural tune-up.</p></div>
+          <div class="val">Rs 30,000</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section section-tint-b">
+    <div class="container reveal">
+      <span class="eyebrow">Next step</span>
+      <h2>Not sure which package fits?</h2>
+      <p class="lede">Start with the launch audit. Five minutes, structured questions, no pressure. You'll get a recommendation and scope document back within 48 hours.</p>
+      <div class="btn-row" style="justify-content:center"><a href="https://tally.so/r/gDJ7Zl" class="btn-primary" target="_self">Start your launch audit</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <span class="wordmark">Orbitra</span>
+        <p>Website, branding, and social presence for Mauritian small businesses — delivered as defined packages with installments.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Site</h5>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/packages">Packages</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:contactus@orbitra.mu">contactus@orbitra.mu</a></li>
+          <li><a href="https://wa.me/23058150532" target="_blank" rel="noopener noreferrer">WhatsApp +230 58150532</a></li>
+          <li><a href="https://tally.so/r/gDJ7Zl" target="_self">Start your launch audit</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">Orbitra · Mauritius · 2026</div>
+  </div>
+</footer>
+
+<script src="/main.js" defer></script>
+</body>
+</html>
